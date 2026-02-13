@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductApp", "ProductApp\ProductApp.csproj", "{EB70F968-908A-4633-AA38-8F96F2ABC9B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductWebApi", "ProductWebApi\ProductWebApi.csproj", "{EA3DFB8B-E934-42A2-B9F0-C6FD5F02D5B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniLinkApi", "MiniLinkApi\MiniLinkApi.csproj", "{DEEAB07A-CCA9-4D96-981F-9DC819930521}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB70F968-908A-4633-AA38-8F96F2ABC9B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB70F968-908A-4633-AA38-8F96F2ABC9B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB70F968-908A-4633-AA38-8F96F2ABC9B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB70F968-908A-4633-AA38-8F96F2ABC9B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA3DFB8B-E934-42A2-B9F0-C6FD5F02D5B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA3DFB8B-E934-42A2-B9F0-C6FD5F02D5B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA3DFB8B-E934-42A2-B9F0-C6FD5F02D5B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA3DFB8B-E934-42A2-B9F0-C6FD5F02D5B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEEAB07A-CCA9-4D96-981F-9DC819930521}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEEAB07A-CCA9-4D96-981F-9DC819930521}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEEAB07A-CCA9-4D96-981F-9DC819930521}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEEAB07A-CCA9-4D96-981F-9DC819930521}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

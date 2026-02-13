@@ -1,0 +1,23 @@
+@model List<ProductApp.Models.Product>
+
+<h1>Liste des produits</h1>
+
+<table>
+    <thead>
+    <tr>
+        <th>Nom</th>
+        <th>Prix</th>
+        <th>Stock</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Name</td>
+            <td>@p.Price</td>
+            <td>@p.Stock</td>
+        </tr>
+    }
+    </tbody>
+</table>
